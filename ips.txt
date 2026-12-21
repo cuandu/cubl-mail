@@ -6,8 +6,8 @@
 # automatically 25 days after they were last seen. See README.txt
 # next to this file for details.
 #
-# Generated: 2026-12-21T02:20:01Z
-# Entries: 440
+# Generated: 2026-12-21T09:20:01Z
+# Entries: 442
 # Delisting: cubl-mail-delist@cuandu.ch
 # License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
 #
@@ -321,6 +321,7 @@
 171.243.49.62 # last=2026-12-02
 172.166.156.104 # last=2026-12-07
 173.231.199.35 # last=2026-12-12
+175.158.203.36 # last=2026-12-21
 176.237.201.109 # last=2026-12-14
 177.234.165.104 # last=2026-12-05
 177.234.190.127 # last=2026-12-06
@@ -444,6 +445,7 @@
 212.64.211.101 # last=2026-12-04
 213.5.64.34 # last=2026-12-08
 213.165.245.133 # last=2026-12-05
+217.150.252.154 # last=2026-12-21
 223.166.20.150 # last=2026-12-09
 223.181.120.39 # last=2026-12-07
 223.185.58.77 # last=2026-12-05
